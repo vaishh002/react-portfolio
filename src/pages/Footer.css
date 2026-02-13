@@ -1,0 +1,31 @@
+.footer {
+  background: linear-gradient(135deg, #1e1e2f, #2c2c54);
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.footer-tag {
+  margin-bottom: 40px;
+  color: #aaa;
+}
+
+.footer-grid {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  margin-bottom: 40px;
+}
+
+.footer-grid h4 {
+  margin-bottom: 10px;
+}
+
+.footer-grid p {
+  color: #ccc;
+}
+
+copyright {
+  font-size: 14px;
+  color: #888;
+}

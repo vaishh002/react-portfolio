@@ -1,0 +1,191 @@
+
+/* =========================
+   PAGE BACKGROUND
+========================= */
+.ui-portfolio {
+  min-height: 100vh;
+  padding: 80px 40px;
+  background: linear-gradient(180deg, #f7f9ff, #eef3ff);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* =========================
+   HEADER
+========================= */
+.portfolio-header {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.portfolio-header h1 {
+  font-size: 56px;
+  font-weight: 800;
+  color: #7c3aed;
+}
+
+.portfolio-header p {
+  margin-top: 14px;
+  max-width: 720px;
+  margin-inline: auto;
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* =========================
+   GRID
+========================= */
+.portfolio-grid {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 32px;
+}
+
+/* =========================
+   CARD BASE
+========================= */
+.portfolio-card {
+  border-radius: 20px;
+  padding: 36px 32px;
+  text-align: center;
+  background: #ffffff;
+  box-shadow: 0 25px 45px rgba(0, 0, 0, 0.08);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+/* Card hover */
+.portfolio-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 35px 70px rgba(0, 0, 0, 0.15);
+}
+
+/* =========================
+   CARD COLOR VARIANTS
+========================= */
+.portfolio-card.blue {
+  background: #eef2ff;
+}
+
+.portfolio-card.orange {
+  background: #fff4e6;
+}
+
+.portfolio-card.green {
+  background: #ecfff3;
+}
+
+/* =========================
+   ICON
+========================= */
+.icon-box {
+  width: 72px;
+  height: 72px;
+  border-radius: 18px;
+  margin: 0 auto 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+/* Icon gradients */
+.purple {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+}
+
+.orange-bg {
+  background: linear-gradient(135deg, #f97316, #ef4444);
+}
+
+.green-bg {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+}
+
+/* =========================
+   TEXT
+========================= */
+.portfolio-card h2 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.portfolio-card h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.portfolio-card p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* =========================
+   BUTTON BASE
+========================= */
+.btn {
+  display: inline-block;
+  margin-top: 26px;
+  padding: 14px 36px;
+  border-radius: 999px;
+  color: white;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* =========================
+   BUTTON COLORS
+========================= */
+.blue-btn {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+}
+
+.orange-btn {
+  background: linear-gradient(135deg, #f97316, #ef4444);
+}
+
+.green-btn {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+}
+
+/* =========================
+   BUTTON HOVER EFFECTS
+========================= */
+.blue-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(99, 102, 241, 0.45);
+}
+
+.orange-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(249, 115, 22, 0.45);
+}
+
+.green-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(34, 197, 94, 0.45);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 900px) {
+  .portfolio-header h1 {
+    font-size: 40px;
+  }
+}
+
+@media (max-width: 600px) {
+  .ui-portfolio {
+    padding: 60px 20px;
+  }
+
+  .portfolio-header h1 {
+    font-size: 32px;
+  }
+}
